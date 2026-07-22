@@ -12,6 +12,8 @@
 
 ## 中文简介
 
+> ChatGPT 资源分享群：704403450
+
 ### 功能特性
 
 - 跳过 Codex 登录阶段的手机号校验
@@ -70,6 +72,8 @@ npm test
 <a id="english"></a>
 
 ## English
+
+> ChatGPT resource sharing group: 704403450
 
 ### Features
 
