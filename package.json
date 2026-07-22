@@ -1,0 +1,9 @@
+{
+  "name": "codex-oauth-auth-fetcher",
+  "displayName": "Codex OAuth auth 获取器",
+  "private": true,
+  "description": "Development checks for the Codex credentials Chrome extension",
+  "scripts": {
+    "test": "node --test"
+  }
+}

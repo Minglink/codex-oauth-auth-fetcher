@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Codex OAuth auth 获取器",
+  "version": "2.1.0",
+  "description": "从浏览器 chatgpt.com 登录态获取 OAuth access_token,生成 Codex CLI auth.json 并复制到剪贴板。",
+  "permissions": [
+    "clipboardWrite"
+  ],
+  "host_permissions": [
+    "https://chatgpt.com/*"
+  ],
+  "action": {
+    "default_title": "Codex OAuth auth 获取器",
+    "default_popup": "popup.html"
+  }
+}
