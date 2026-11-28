@@ -12,7 +12,7 @@
 
 ## 中文简介
 
-> ChatGPT 资源分享群：704403450
+> ChatGPT 资源分享群：1084913983
 
 ### 功能特性
 
@@ -73,7 +73,7 @@ npm test
 
 ## English
 
-> ChatGPT resource sharing group: 704403450
+> ChatGPT resource sharing group: 1084913983
 
 ### Features
 
